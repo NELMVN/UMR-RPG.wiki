@@ -1,1 +1,1 @@
-Welcome to the UMR-RPG wiki!
+This guide was based on this auto-translated map, https://www.epicwar.com/maps/315013/. The translation was suck, this guide makes this map playable at least.
